@@ -2,6 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Hamza+Nazir;Staff+Software+Engineer;Full+Stack+%26+Generative+AI;Building+LLM+apps+that+ship+to+production" alt="Typing SVG" />
 
+<a href="https://www.linkedin.com/in/hamza-nazir-910214192/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:hamza40nazir@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 </div>
@@ -11,8 +12,8 @@
 ## 🚀 About Me
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=400&color=E6EDF3&multiline=true&repeat=false&width=1000&height=135&lines=%F0%9F%A7%A0+Staff+Software+Engineer+specializing+in+Full+Stack+Development+and+Generative+AI;%F0%9F%A4%96+Building+RAG+pipelines%2C+agentic+workflows%2C+and+document+intelligence+with+Azure+OpenAI+%26+LangChain;%E2%9A%A1+From+real-time+messaging+at+Skype+(Microsoft)+to+AR%2FVR+at+uSens+to+AI-powered+SaaS+today;%F0%9F%92%B0+Obsessed+with+LLM+cost+and+quality%3A+model+routing%2C+prompt+caching%2C+LLM-as-judge+evals;%F0%9F%A4%9D+Love+owning+products+end+to+end+and+mentoring+engineers">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=400&color=24292F&multiline=true&repeat=false&width=1000&height=135&lines=%F0%9F%A7%A0+Staff+Software+Engineer+specializing+in+Full+Stack+Development+and+Generative+AI;%F0%9F%A4%96+Building+RAG+pipelines%2C+agentic+workflows%2C+and+document+intelligence+with+Azure+OpenAI+%26+LangChain;%E2%9A%A1+From+real-time+messaging+at+Skype+(Microsoft)+to+AR%2FVR+at+uSens+to+AI-powered+SaaS+today;%F0%9F%92%B0+Obsessed+with+LLM+cost+and+quality%3A+model+routing%2C+prompt+caching%2C+LLM-as-judge+evals;%F0%9F%A4%9D+Love+owning+products+end+to+end+and+mentoring+engineers" alt="About Me" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=400&color=E6EDF3&multiline=true&repeat=false&width=1000&height=135&lines=%F0%9F%A7%A0+Full+Stack+Developer+specializing+in+MERN%2C+Next.js%2C+NestJS%2FGraphQL%2C+and+AI+Automation;%F0%9F%A4%96+Building+production+web+apps%2C+serverless+pipelines%2C+and+AI-assisted+automation+workflows;%E2%9A%A1+Hands-on+with+AWS+(Lambda%2C+SQS%2C+EC2)%2C+Azure+Storage%2C+Supabase+Edge+Functions%2C+Auth0+%26+Stripe;%F0%9F%9A%80+Owning+features+end+to+end+from+database+schema+to+deployed+UI;%F0%9F%A4%9D+Love+shipping+reliable+products+and+leading+engineering+teams">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=400&color=24292F&multiline=true&repeat=false&width=1000&height=135&lines=%F0%9F%A7%A0+Full+Stack+Developer+specializing+in+MERN%2C+Next.js%2C+NestJS%2FGraphQL%2C+and+AI+Automation;%F0%9F%A4%96+Building+production+web+apps%2C+serverless+pipelines%2C+and+AI-assisted+automation+workflows;%E2%9A%A1+Hands-on+with+AWS+(Lambda%2C+SQS%2C+EC2)%2C+Azure+Storage%2C+Supabase+Edge+Functions%2C+Auth0+%26+Stripe;%F0%9F%9A%80+Owning+features+end+to+end+from+database+schema+to+deployed+UI;%F0%9F%A4%9D+Love+shipping+reliable+products+and+leading+engineering+teams" alt="About Me" />
 </picture>
 
 ---
@@ -92,9 +93,8 @@
 
 | Role | Company | Years |
 |---|---|---|
-| 🧠 Staff Software Engineer | Coding Crafts | 2020 to Present |
-| ⚙️ Senior Software Engineer | uSens Inc | 2017 to 2020 |
-| 💬 Software Engineer II | Skype (Microsoft) | 2014 to 2016 |
+| 💻 Software Engineer | Coding Crafts | Jan 2021 to Present |
+| 🧪 Software Development Engineer in Test | DevFactori | Aug 2020 to Dec 2020 |
 
 </td>
 <td valign="middle" width="45%" align="center">
